@@ -33,7 +33,8 @@
       }
 
       footer {
-        padding: 10px;
+        padding: 20px;
+        align-items: center;
       }
 
       .pdf-button {
@@ -665,21 +666,31 @@
 
   
   <footer>
+    <hr>
     <form>
       <h3>Message Box</h3>
       <label>Email</label>
       <input name="email" type="email" id="email">
 
-      <br>
+      <br> <br>
 
       <label>Text</label>
       <input name="text" type="text" id="text">
+
+      <button id="submit-button">Submit</button>
     </form>
   </footer>
 
     <hr />
     <hr />
     <hr />
+    <hr />
+    <hr />
+    <hr />
+
+    <script>
+      button = document.getElementById("submit-button");
+    </script>
   </body>
 </html>
 
