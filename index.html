@@ -678,6 +678,7 @@
       <input name="text" type="text" id="text">
 
       <button id="submit-button">Submit</button>
+      <p id="submit-msg"></p>
     </form>
   </footer>
 
@@ -689,7 +690,10 @@
     <hr />
 
     <script>
-      button = document.getElementById("submit-button");
+      let msg = document.getElementById("submit-msg");
+      document.getElementById("myBtn").onclick = function () {
+        msg.innerHTML = "Thanks! We will get back to you soon!"
+      }
     </script>
   </body>
 </html>
