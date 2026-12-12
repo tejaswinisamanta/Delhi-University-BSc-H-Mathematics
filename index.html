@@ -35,6 +35,7 @@
       footer {
         padding: 20px;
         align-items: center;
+        margin: 0 auto;
       }
 
       .pdf-button {
@@ -667,17 +668,21 @@
   
   <footer>
     <hr>
+    
     <form>
       <h3>Message Box</h3>
       <label>Email</label>
-      <input name="email" type="email" id="email">
+      <input name="email" type="email" id="email" required>
 
       <br> <br>
 
       <label>Text</label>
-      <input name="text" type="text" id="text">
+      <input name="text" type="text" id="text" required>
 
-      <button id="submit-button">Submit</button>
+      <br> <br>
+
+      <button id="submit-button" class="syllabus-button">Submit</button>
+
       <p id="submit-msg"></p>
     </form>
   </footer>
